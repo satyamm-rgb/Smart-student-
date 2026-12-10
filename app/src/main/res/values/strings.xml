@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">Smart Student</string>
+    <string name="app_tagline">All-in-One Student Life Manager</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_expenses">Expenses</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_routine">Routine</string>
+    <string name="nav_profile">Profile</string>
+    <string name="nav_study">Study Planner</string>
+    <string name="nav_insights">Smart Insights</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title">Welcome to Smart Student</string>
+    <string name="onboarding_subtitle">Organize your classes, expenses, daily routine, and study goals — all saved privately on your device.</string>
+    <string name="onboarding_load_default_routine">Load starter daily routine</string>
+    <string name="onboarding_load_default_routine_desc">Pre-fills 8 classic student blocks from Wake Up to Sleep</string>
+    <string name="onboarding_start_button">Start Managing My Semester</string>
+
+    <!-- Common -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_add">Add</string>
+    <string name="action_back">Back</string>
+    <string name="action_confirm">Confirm</string>
+
+    <!-- Validation -->
+    <string name="error_required_field">This field is required</string>
+    <string name="error_invalid_amount">Enter a valid amount greater than 0</string>
+    <string name="error_invalid_time_range">End time must be after start time</string>
+    <string name="error_invalid_classes">Attended classes cannot exceed total classes</string>
+</resources>

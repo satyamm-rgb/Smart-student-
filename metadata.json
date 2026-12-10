@@ -1,0 +1,6 @@
+{
+  "name": "Smart Student",
+  "description": "All-in-one college student life manager for daily routines, expenses, college attendance, study schedules, and data-driven insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
